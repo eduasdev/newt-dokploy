@@ -1,0 +1,10 @@
+# Local environment file with real credentials
+.env
+
+# Compose secret file (if you switch to the secrets method)
+newt-config.secret
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
